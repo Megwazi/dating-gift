@@ -1,1 +1,110 @@
 @import "tailwindcss";
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+@font-face {
+  font-family: "Cut1";
+  src: url("./assets/fonts/ASTAB___.TTF") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cut2";
+  src: url("./assets/fonts/DSnetStamped.ttf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cut3";
+  src: url("./assets/fonts/earwigfactoryrg.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cut4";
+  src: url("./assets/fonts/REVISTA.ttf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SFProMedium";
+  src: url("./assets/fonts/SFPRODISPLAYMEDIUM.OTF") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SFProBold";
+  src: url("./assets/fonts/SFPRODISPLAYBOLD.OTF") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SFProRegular";
+  src: url("./assets/fonts/SFPRODISPLAYREGULAR.OTF") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SFProThinItalic";
+  src: url("./assets/fonts/SFPRODISPLAYTHINITALIC.OTF") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Rosabella";
+  src: url("./assets/fonts/RosabeliaSLDT") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+.Cut1 {
+  font-family: "Cut1", sans-serif;
+}
+
+.Cut2 {
+  font-family: "Cut2", sans-serif;
+}
+
+.Cut3 {
+  font-family: "Cut3", sans-serif;
+}
+
+.Cut4 {
+  font-family: "Cut4", sans-serif;
+}
+
+.SFMed {
+  font-family: "SFProMedium";
+}
+
+.SFBold {
+  font-family: "SFProBold";
+}
+
+.SFReg {
+  font-family: "SFProRegular";
+}
+
+.SFThin {
+  font-family: "SFProThinItalic";
+}
+
+.Rosabella {
+  font-family: "Rosabella";
+}
+
+.glass {
+  /* From https://css.glass */
+  background: rgba(148, 148, 148, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+}
