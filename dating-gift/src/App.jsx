@@ -1,7 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 function App() {
-  const [count, setCount] = useState(0);
+  const [show, setShow] = useState(false);
+
+  useEffect(() => {
+    setShow(true);
+  }, []);
 
   return (
     <>
@@ -17,30 +21,46 @@ function App() {
         </div>
       </header>
 
-      <body className="bg-black text-white mx-[15%]">
-        <div className="pt-24 mt-6 flex">
-          <div className=" w-[50%]">
-            <h1 className="md:text-[3vw] text-3xl pb-6 SFBold border-b">
-              O presente <span className="text-pink-600">PERFEITO</span>
-              <br /> para o seu amor.
-            </h1>
-          </div>
+      <body className="bg-black text-white">
+        <div className="pt-24 mt-6 flex justify-center">
+          <h1 className="md:text-[3vw] text-3xl pb-6 SFBold border-b">
+            O presente <span className="text-pink-600">PERFEITO</span>
+            <br /> para o seu amor.
+          </h1>
           <div className="SFBold md:text-[2vw] pl-5">
             <div className="flex">
               <i class="bi bi-check-square  text-pink-600 mr-5"></i>
-              <p>Simples</p>
+              <p
+                className={`transition-opacity duration-2000 delay-200 ${
+                  show ? "opacity-100" : "opacity-0"
+                }`}
+              >
+                Criativo
+              </p>
             </div>
             <div className="flex">
               <i class="bi bi-check-square text-pink-600 mr-5"></i>
-              <p>Bonito</p>
+              <p
+                className={`transition-opacity duration-2000 delay-500 ${
+                  show ? "opacity-100" : "opacity-0"
+                }`}
+              >
+                Bonito
+              </p>
             </div>
             <div className="flex">
               <i class="bi bi-check-square text-pink-600 mr-5"></i>
-              <p>Barato</p>
+              <p
+                className={`transition-opacity duration-2000 delay-700 ${
+                  show ? "opacity-100" : "opacity-0"
+                }`}
+              >
+                Barato
+              </p>
             </div>
           </div>
         </div>
-        <div className="w-[50%] flex text-[1vw]">
+        <div className="flex w[50%] justify-center pt-6">
           <p className="SFReg">Compatível com </p>
           <div className="flex ml-2">
             <div className="relative flex group">
@@ -59,6 +79,20 @@ function App() {
               <i class="bi bi-browser-firefox"></i>
               <span className="tooltip-balao">Firefox</span>
             </div>
+          </div>
+        </div>
+        <div className="flex justify-center pt-[10%]">
+          <h1 className="SFBold text-5xl py-[5%]">Diversos Modelos</h1>
+        </div>
+        <div className="flex px-6 justify-evenly">
+          <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+            <p className="text-white">Placeholder</p>
+          </div>
+          <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+            <p className="text-white">Placeholder</p>
+          </div>
+          <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+            <p className="text-white">Placeholder</p>
           </div>
         </div>
       </body>
