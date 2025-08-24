@@ -15,8 +15,8 @@ function App() {
         <div className="flex justify-center">
           <div className="fixed top-4 left-1/2 -translate-x-1/2 bg-white/20 backdrop-blur-md border border-white/30 shadow-lg rounded-2xl w-[75%] md:w-[50%] py-2 z-50">
             <div className="flex justify-evenly text-center text-sm md:text-2xl SFMed text-white">
-              <p>Inicio</p>
-              <p>Modelos</p>
+              <a href="#inicio">Inicio</a>
+              <a href="#modelos">Modelos</a>
               <p>Preços</p>
             </div>
           </div>
@@ -24,44 +24,46 @@ function App() {
       </header>
 
       <body className="bg-black text-white">
-        <div className="pt-24 mt-6 flex justify-center">
-          <h1 className="md:text-[3vw] text-3xl pb-6 SFBold border-b">
-            O presente <span className="text-pink-600">PERFEITO</span>
-            <br /> para o seu amor.
-          </h1>
-          <div className="SFBold md:text-[2vw] pl-5">
-            <div className="flex">
-              <i class="bi bi-check-square  text-pink-600 mr-5"></i>
-              <p
-                className={`transition-opacity duration-2000 delay-200 ${
-                  show ? "opacity-100" : "opacity-0"
-                }`}
-              >
-                Criativo
-              </p>
-            </div>
-            <div className="flex">
-              <i class="bi bi-check-square text-pink-600 mr-5"></i>
-              <p
-                className={`transition-opacity duration-2000 delay-500 ${
-                  show ? "opacity-100" : "opacity-0"
-                }`}
-              >
-                Bonito
-              </p>
-            </div>
-            <div className="flex">
-              <i class="bi bi-check-square text-pink-600 mr-5"></i>
-              <p
-                className={`transition-opacity duration-2000 delay-700 ${
-                  show ? "opacity-100" : "opacity-0"
-                }`}
-              >
-                Barato
-              </p>
+        <section id="inicio">
+          <div className="pt-24 mt-6 flex justify-center">
+            <h1 className="md:text-[3vw] text-3xl pb-6 SFBold border-b">
+              O presente <span className="text-pink-600">PERFEITO</span>
+              <br /> para o seu amor.
+            </h1>
+            <div className="SFBold md:text-[2vw] pl-5">
+              <div className="flex">
+                <i class="bi bi-check-square  text-pink-600 mr-5"></i>
+                <p
+                  className={`transition-opacity duration-2000 delay-200 ${
+                    show ? "opacity-100" : "opacity-0"
+                  }`}
+                >
+                  Criativo
+                </p>
+              </div>
+              <div className="flex">
+                <i class="bi bi-check-square text-pink-600 mr-5"></i>
+                <p
+                  className={`transition-opacity duration-2000 delay-500 ${
+                    show ? "opacity-100" : "opacity-0"
+                  }`}
+                >
+                  Bonito
+                </p>
+              </div>
+              <div className="flex">
+                <i class="bi bi-check-square text-pink-600 mr-5"></i>
+                <p
+                  className={`transition-opacity duration-2000 delay-700 ${
+                    show ? "opacity-100" : "opacity-0"
+                  }`}
+                >
+                  Barato
+                </p>
+              </div>
             </div>
           </div>
-        </div>
+        </section>
         <div className="flex w[50%] justify-center py-6">
           <p className="SFReg">Compatível com </p>
           <div className="flex ml-2">
@@ -100,51 +102,53 @@ function App() {
           </div>
         </div>
 
-        <div className="flex justify-center pt-[10%]">
-          <div className="pb-6">
-            <Typewriter />
-          </div>
-        </div>
-        <div className="flex px-6 justify-evenly">
-          <div className="flex flex-col items-center w-[20%]">
-            <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-              <p className="text-white">Placeholder</p>
+        <section id="modelos">
+          <div className="flex justify-center pt-[10%]">
+            <div className="pb-6">
+              <Typewriter />
             </div>
-            <p className="my-2 text-lg SFMed text-center text-white">
-              Tema Hello Kitty
-            </p>
-            <p className="SFReg text-center">
-              Um tema delicado, inspirado na Hello Kitty, perfeito para declarar
-              seu amor de forma fofa e charmosa.
-            </p>
           </div>
+          <div className="flex px-6 justify-evenly">
+            <div className="flex flex-col items-center w-[20%]">
+              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+                <p className="text-white">Placeholder</p>
+              </div>
+              <p className="my-2 text-lg SFMed text-center text-white">
+                Tema Hello Kitty
+              </p>
+              <p className="SFReg text-center">
+                Um tema delicado, inspirado na Hello Kitty, perfeito para
+                declarar seu amor de forma fofa e charmosa.
+              </p>
+            </div>
 
-          <div className="flex flex-col items-center w-[20%]">
-            <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-              <p className="text-white">Placeholder</p>
+            <div className="flex flex-col items-center w-[20%]">
+              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+                <p className="text-white">Placeholder</p>
+              </div>
+              <p className="my-2 text-lg SFMed text-center text-white">
+                Tema Padrão
+              </p>
+              <p className="SFReg text-center">
+                Clássico e romântico, com corações e formas clean para celebrar
+                o amor de maneira elegante.
+              </p>
             </div>
-            <p className="my-2 text-lg SFMed text-center text-white">
-              Tema Padrão
-            </p>
-            <p className="SFReg text-center">
-              Clássico e romântico, com corações e formas clean para celebrar o
-              amor de maneira elegante.
-            </p>
-          </div>
 
-          <div className="flex flex-col items-center w-[20%]">
-            <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-              <p className="text-white">Placeholder</p>
+            <div className="flex flex-col items-center w-[20%]">
+              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+                <p className="text-white">Placeholder</p>
+              </div>
+              <p className="mt-2 text-lg SFMed text-center text-white">
+                Tema Minecraft
+              </p>
+              <p className="SFReg text-center">
+                Um tema em blocos pixelados, perfeito para casais que
+                compartilham aventuras dentro e fora do mundo do Minecraft.
+              </p>
             </div>
-            <p className="mt-2 text-lg SFMed text-center text-white">
-              Tema Minecraft
-            </p>
-            <p className="SFReg text-center">
-              Um tema em blocos pixelados, perfeito para casais que compartilham
-              aventuras dentro e fora do mundo do Minecraft.
-            </p>
           </div>
-        </div>
+        </section>
       </body>
     </>
   );
