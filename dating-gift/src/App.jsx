@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import searchGif from "./assets/img/textGif.gif";
+import Typewriter from "./Typewritter";
 
 function App() {
   const [show, setShow] = useState(false);
@@ -60,7 +62,7 @@ function App() {
             </div>
           </div>
         </div>
-        <div className="flex w[50%] justify-center pt-6">
+        <div className="flex w[50%] justify-center py-6">
           <p className="SFReg">Compatível com </p>
           <div className="flex ml-2">
             <div className="relative flex group">
@@ -81,18 +83,66 @@ function App() {
             </div>
           </div>
         </div>
+        <div className="flex justify-center pt-7">
+          <div className="flex w-[40%]">
+            <p className="SFBold text-[1.5vw]">
+              Já pensou em surpreender seu amor com um presente digital único?
+              Crie um site personalizado do relacionamento de vocês, cheio de
+              fotos, memórias e carinho em cada detalhe.{" "}
+            </p>
+          </div>
+          <div className="flex w-[30%] bg-gray-900 rounded-l-3xl rounded-tr-3xl p-4">
+            <p className="SFThin text-2xl">
+              "O presente mais precioso que você pode dar a alguém é o seu tempo
+              e atenção.” <br />
+              <br /> - (Autor desconhecido)
+            </p>
+          </div>
+        </div>
+
         <div className="flex justify-center pt-[10%]">
-          <h1 className="SFBold text-5xl py-[5%]">Diversos Modelos</h1>
+          <div className="pb-6">
+            <Typewriter />
+          </div>
         </div>
         <div className="flex px-6 justify-evenly">
-          <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-            <p className="text-white">Placeholder</p>
+          <div className="flex flex-col items-center w-[20%]">
+            <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+              <p className="text-white">Placeholder</p>
+            </div>
+            <p className="my-2 text-lg SFMed text-center text-white">
+              Tema Hello Kitty
+            </p>
+            <p className="SFReg text-center">
+              Um tema delicado, inspirado na Hello Kitty, perfeito para declarar
+              seu amor de forma fofa e charmosa.
+            </p>
           </div>
-          <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-            <p className="text-white">Placeholder</p>
+
+          <div className="flex flex-col items-center w-[20%]">
+            <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+              <p className="text-white">Placeholder</p>
+            </div>
+            <p className="my-2 text-lg SFMed text-center text-white">
+              Tema Padrão
+            </p>
+            <p className="SFReg text-center">
+              Clássico e romântico, com corações e formas clean para celebrar o
+              amor de maneira elegante.
+            </p>
           </div>
-          <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-            <p className="text-white">Placeholder</p>
+
+          <div className="flex flex-col items-center w-[20%]">
+            <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+              <p className="text-white">Placeholder</p>
+            </div>
+            <p className="mt-2 text-lg SFMed text-center text-white">
+              Tema Minecraft
+            </p>
+            <p className="SFReg text-center">
+              Um tema em blocos pixelados, perfeito para casais que compartilham
+              aventuras dentro e fora do mundo do Minecraft.
+            </p>
           </div>
         </div>
       </body>
