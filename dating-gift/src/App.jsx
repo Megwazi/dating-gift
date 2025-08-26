@@ -42,7 +42,7 @@ function App() {
       <body className="bg-black text-white">
         <section id="inicio">
           <div className="md:pt-24 mt-6 flex justify-center">
-            <h1 className="md:text-[3vw] text-3xl pb-6 SFBold border-b">
+            <h1 className="md:text-[3vw] text-2xl pb-6 SFBold border-b">
               O presente <span className="text-pink-600">PERFEITO</span>
               <br /> para o seu amor.
             </h1>
