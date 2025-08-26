@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import searchGif from "./assets/img/textGif.gif";
 import Typewriter from "./Typewritter";
+import Cards from "./Cards";
 
 function App() {
   const [show, setShow] = useState(false);
@@ -40,7 +41,7 @@ function App() {
 
       <body className="bg-black text-white">
         <section id="inicio">
-          <div className="pt-24 mt-6 flex justify-center">
+          <div className="md:pt-24 mt-6 flex justify-center">
             <h1 className="md:text-[3vw] text-3xl pb-6 SFBold border-b">
               O presente <span className="text-pink-600">PERFEITO</span>
               <br /> para o seu amor.
@@ -100,9 +101,9 @@ function App() {
             </div>
           </div>
         </div>
-        <div className="flex justify-center pt-7">
-          <div className="flex w-[40%]">
-            <p className="SFBold text-[1.5vw]">
+        <div className="md:flex justify-center pt-7">
+          <div className="flex md:w-[40%] w-[80%] px-4 md:px-0">
+            <p className="SFBold md:text-[1.5vw]">
               Já pensou em surpreender seu amor com um presente digital único?
               Crie um site personalizado do relacionamento de vocês, cheio de
               fotos, memórias e carinho em cada detalhe.{" "}
@@ -179,167 +180,7 @@ function App() {
           <div className="flex justify-center">
             <div className=" w-[15%] border-t border-pink-600"></div>
           </div>
-          <div className="pt-10 flex px-[15%] justify-evenly">
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="border-1 border-pink-600 w-[20vw] h-[40vh] max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
-                <div className="w-[100%] h-[100%]">
-                  <div className="h-[25%] items-center flex justify-center">
-                    <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                      Plano Econômico
-                    </p>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="text-4xl SFBold py-5 flex w-[100%]">
-                      <div className="w-[50%] flex justify-start items-center pl-[10%]">
-                        <p>R$19,90</p>
-                      </div>
-                      <div className="w-[50%] flex justify-end pr-[10%]">
-                        <i class="bi bi-tag-fill text-6xl text-pink-500"></i>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="p-3 SFMed text-sm">
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Acesso por 1 semana</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Opção de editar</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Todos temas liberados</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-x-circle-fill pr-4"></i>
-                        <p>Todos módulos liberados</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="flex justify-center py-[10%]">
-                      <button
-                        onClick="#"
-                        className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-                      >
-                        Escolher plano
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="border-1 border-pink-600 w-[20vw] h-[40vh] max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
-                <div className="w-[100%] h-[100%]">
-                  <div className="h-[25%] items-center flex justify-center">
-                    <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                      Plano Padrão
-                    </p>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="text-4xl SFBold py-5 flex w-[100%]">
-                      <div className="w-[50%] flex justify-start items-center pl-[10%]">
-                        <p>R$29,90</p>
-                      </div>
-                      <div className="w-[50%] flex justify-end pr-[10%]">
-                        <i class="bi bi-fire text-6xl text-pink-500"></i>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="p-3 SFMed text-sm">
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Acesso por 1 ano</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Opção de editar</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Todos temas liberados</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Todos módulos liberados</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="flex justify-center py-[10%]">
-                      <button
-                        onClick="#"
-                        className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-                      >
-                        Escolher plano
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="border-1 border-pink-600 w-[20vw] h-[40vh] max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
-                <div className="w-[100%] h-[100%]">
-                  <div className="h-[25%] items-center flex justify-center">
-                    <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                      Plano Vitalício
-                    </p>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="text-4xl SFBold py-5 flex w-[100%]">
-                      <div className="w-[50%] flex justify-start items-center pl-[10%]">
-                        <p>R$49,90</p>
-                      </div>
-                      <div className="w-[50%] flex justify-end pr-[10%]">
-                        <i class="bi bi-calendar-heart-fill text-6xl text-pink-500"></i>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="p-3 SFMed text-sm">
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Acesso vitalício</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Opção de editar</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Todos temas liberados</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Todos módulos liberados</p>
-                      </div>
-                      <div className="flex">
-                        <i class="bi bi-check-circle-fill pr-4"></i>
-                        <p>Personalizações especiais</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="h-[25%]">
-                    <div className="flex justify-center py-[10%]">
-                      <button
-                        onClick="#"
-                        className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-                      >
-                        Escolher plano
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <Cards />
         </section>
       </body>
     </>

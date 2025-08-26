@@ -39,8 +39,8 @@ export default function Typewriter() {
   }, []);
 
   return (
-    <div className="border-2 rounded-2xl border-pink-600 p-4 inline-block min-w-[83ch] text-center">
-      <span className="text-5xl SFBold">
+    <div className="border-2 rounded-2xl border-pink-600 p-4 inline-block md:min-w-[83ch] min-w-[37ch] text-center">
+      <span className="md:text-5xl text-3xl SFBold">
         {messages[index].substring(0, subIndex)}
         <span
           className={`${
