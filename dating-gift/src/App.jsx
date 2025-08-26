@@ -80,7 +80,7 @@ function App() {
             </div>
           </div>
         </section>
-        <div className="flex w[50%] justify-center py-6">
+        <div className="flex w[50%] justify-center py-6 md:text-base text-xs">
           <p className="SFReg">Compatível com </p>
           <div className="flex ml-2">
             <div className="relative flex group">
