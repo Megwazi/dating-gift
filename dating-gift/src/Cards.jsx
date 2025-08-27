@@ -141,10 +141,6 @@ function Cards() {
                   <i class="bi bi-check-circle-fill pr-4"></i>
                   <p>Todos módulos liberados</p>
                 </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Personalizações especiais</p>
-                </div>
               </div>
             </div>
             <div className="h-[25%]">
