@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import searchGif from "./assets/img/textGif.gif";
 import Typewriter from "./Typewritter";
 import Cards from "./Cards";
+import HeaderItems from "./HeaderItems";
 
 function App() {
   const [show, setShow] = useState(false);
@@ -13,30 +14,7 @@ function App() {
   return (
     <>
       <header className="pb-24">
-        <div className="flex justify-center">
-          <div className="fixed top-4 left-1/2 -translate-x-1/2 bg-white/20 backdrop-blur-md border border-white/30 shadow-lg rounded-2xl w-[75%] md:w-[50%] py-2 z-50">
-            <div className="flex justify-evenly text-center text-sm md:text-2xl SFMed text-white">
-              <a
-                href="#inicio"
-                className="transition easy-in-out hover:text-pink-400"
-              >
-                Inicio
-              </a>
-              <a
-                href="#modelos"
-                className="transition easy-in-out hover:text-pink-400"
-              >
-                Modelos
-              </a>
-              <a
-                href="#precos"
-                className="transition easy-in-out hover:text-pink-400"
-              >
-                Preços
-              </a>
-            </div>
-          </div>
-        </div>
+        <HeaderItems />
       </header>
 
       <body className="bg-black text-white">
@@ -80,6 +58,7 @@ function App() {
             </div>
           </div>
         </section>
+
         <div className="flex w[50%] justify-center py-6 md:text-base text-xs">
           <p className="SFReg">Compatível com </p>
           <div className="flex ml-2">
