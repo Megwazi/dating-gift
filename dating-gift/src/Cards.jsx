@@ -1,8 +1,8 @@
 function Cards() {
   return (
-    <div className="pt-10 px-[15%] md:flex md:justify-evenly">
-      <div className="flex flex-col items-center md:w-[20%] py-4">
-        <div className="border-1 border-pink-600 w-full md:w-[20vw] h-[40vh] md:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
+    <div className="pt-10 px-[15%] lg:flex lg:justify-evenly">
+      <div className="flex flex-col items-center lg:w-[20%] py-4">
+        <div className="border-1 border-pink-600 w-full lg:w-[20vw] h-[40vh] lg:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
           <div className="w-[100%] h-[100%]">
             <div className="h-[25%] items-center flex justify-center">
               <p className="text-center border-b border-dotted SFReg w-full pb-4">
@@ -39,22 +39,20 @@ function Cards() {
                 </div>
               </div>
             </div>
-            <div className="h-[25%]">
-              <div className="flex justify-center py-[10%]">
-                <button
-                  onClick="#"
-                  className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-                >
-                  Escolher plano
-                </button>
-              </div>
+            <div className="h-[25%] flex justify-center items-center">
+              <button
+                onClick="#"
+                className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
+              >
+                Escolher plano
+              </button>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="flex flex-col items-center md:w-[20%] py-4">
-        <div className="border-1 border-pink-600 w-full md:w-[20vw] h-[40vh] md:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
+      <div className="flex flex-col items-center lg:w-[20%] py-4">
+        <div className="border-1 border-pink-600 w-full lg:w-[20vw] h-[40vh] lg:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
           <div className="w-[100%] h-[100%]">
             <div className="h-[25%] items-center flex justify-center">
               <p className="text-center border-b border-dotted SFReg w-full pb-4">
@@ -91,22 +89,20 @@ function Cards() {
                 </div>
               </div>
             </div>
-            <div className="h-[25%]">
-              <div className="flex justify-center py-[10%]">
-                <button
-                  onClick="#"
-                  className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-                >
-                  Escolher plano
-                </button>
-              </div>
+            <div className="h-[25%] flex justify-center items-center">
+              <button
+                onClick="#"
+                className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
+              >
+                Escolher plano
+              </button>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="flex flex-col items-center md:w-[20%] py-4">
-        <div className="border-1 border-pink-600 w-full md:w-[20vw] h-[40vh] md:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
+      <div className="flex flex-col items-center lg:w-[20%] py-4">
+        <div className="border-1 border-pink-600 w-full lg:w-[20vw] h-[40vh] lg:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
           <div className="w-[100%] h-[100%]">
             <div className="h-[25%] items-center flex justify-center">
               <p className="text-center border-b border-dotted SFReg w-full pb-4">
@@ -143,15 +139,13 @@ function Cards() {
                 </div>
               </div>
             </div>
-            <div className="h-[25%]">
-              <div className="flex justify-center py-[10%]">
-                <button
-                  onClick="#"
-                  className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-                >
-                  Escolher plano
-                </button>
-              </div>
+            <div className="h-[25%] justify-center items-center flex">
+              <button
+                onClick="#"
+                className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
+              >
+                Escolher plano
+              </button>
             </div>
           </div>
         </div>
