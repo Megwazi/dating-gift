@@ -158,7 +158,7 @@ function App() {
           <div className="flex justify-center">
             <div className=" w-[15%] border-t border-pink-600"></div>
           </div>
-          <div className="py-6 ">
+          <div className="py-6 lg:flex">
             {/*
             bi bi-check-circle = Positivo
             bi bi-x-circle = Negativo
