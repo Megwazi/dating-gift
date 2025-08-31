@@ -1,7 +1,7 @@
 const NewCard = (props) => {
   return (
     <div className="px-[5vw]">
-      <div className="relative border-2 rounded-2xl border-pink-600 h-[45vh]">
+      <div className="relative border-2 rounded-2xl border-pink-600">
         <div className="text-center py-[1vh] border-b-1 border-dotted">
           <p className="text-base SFReg">{props.titulo}</p>
         </div>
@@ -34,13 +34,15 @@ const NewCard = (props) => {
             <p>{props.desc5}</p>
           </div>
         </div>
-        <div className="absolute bottom-10 flex justify-center w-full">
-          <button
-            onClick="#"
-            className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-          >
-            Escolher Plano
-          </button>
+        <div className="flex justify-center items-center py-5">
+          <div className="w-[50%] h-[5vh] ">
+            <button
+              onClick="#"
+              className="border-1 rounded-xl p-2 h-full w-full SFReg text-[100%] hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
+            >
+              Escolher Plano
+            </button>
+          </div>
         </div>
       </div>
     </div>
