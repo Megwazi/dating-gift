@@ -202,7 +202,7 @@ function App() {
                 iconOp1="bi bi-check-circle"
                 desc4="Todos módulos liberados"
                 iconOp2="bi bi-check-circle"
-                desc5="Opções exclusivas de personalização"
+                desc5="Mais opções de personalização"
               />
             </div>
           </div>
