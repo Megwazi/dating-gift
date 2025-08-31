@@ -1,157 +1,50 @@
-const Cards = (props) => {
+const NewCard = (props) => {
   return (
-    <div className="pt-10 px-[15%] lg:flex lg:justify-evenly">
-      <div className="flex flex-col items-center lg:w-[20%] py-4">
-        <div className="border-1 border-pink-600 w-full lg:w-[20vw] h-[40vh] lg:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
-          <div className="w-[100%] h-[100%]">
-            <div className="h-[25%] items-center flex justify-center">
-              <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                {props.valor}
-              </p>
-            </div>
-            <div className="h-[25%]">
-              <div className="text-4xl SFBold py-5 flex w-[100%]">
-                <div className="w-[50%] flex justify-start items-center pl-[10%]">
-                  <p>R$19,90</p>
-                </div>
-                <div className="w-[50%] flex justify-end pr-[10%]">
-                  <i class="bi bi-tag-fill text-6xl text-pink-500"></i>
-                </div>
-              </div>
-            </div>
-            <div className="h-[25%]">
-              <div className="p-3 SFMed text-sm">
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Acesso por 1 semana</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Opção de editar</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Todos temas liberados</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-x-circle-fill pr-4"></i>
-                  <p>Todos módulos liberados</p>
-                </div>
-              </div>
-            </div>
-            <div className="h-[25%] flex justify-center items-center">
-              <button
-                onClick="#"
-                className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-              >
-                Escolher plano
-              </button>
-            </div>
+    <div className="px-[5vw]">
+      <div className="relative border-2 rounded-2xl border-pink-600 h-[40vh]">
+        <div className="text-center py-[1vh] border-b-1 border-dotted">
+          <p className="text-base SFReg">{props.titulo}</p>
+        </div>
+        <div className="flex gap-[25%] justify-center h-[10vh] items-center">
+          <p className="text-[10vw] SFBold">R${props.valor}</p>
+
+          <p className="text-[10vw]">
+            <i className={props.icone}></i>
+          </p>
+        </div>
+        <div className="px-10 SFMed">
+          <div className="flex gap-3">
+            <i class="bi bi-check-circle text-pink-500"></i>
+            <p>{props.desc1}</p>
+          </div>
+          <div className="flex gap-3">
+            <i class="bi bi-check-circle text-pink-500"></i>
+            <p>{props.desc2}</p>
+          </div>
+          <div className="flex gap-3">
+            <i className="bi bi-check-circle text-pink-500"></i>
+            <p>{props.desc3}</p>
+          </div>
+          <div className="flex gap-3">
+            <i className={`${props.iconOp1} text-pink-500`}></i>
+            <p>{props.desc4}</p>
+          </div>
+          <div className="flex gap-3">
+            <i className={`${props.iconOp2} text-pink-500`}></i>
+            <p>{props.desc5}</p>
           </div>
         </div>
-      </div>
-
-      <div className="flex flex-col items-center lg:w-[20%] py-4">
-        <div className="border-1 border-pink-600 w-full lg:w-[20vw] h-[40vh] lg:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
-          <div className="w-[100%] h-[100%]">
-            <div className="h-[25%] items-center flex justify-center">
-              <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                Plano Padrão
-              </p>
-            </div>
-            <div className="h-[25%]">
-              <div className="text-4xl SFBold py-5 flex w-[100%]">
-                <div className="w-[50%] flex justify-start items-center pl-[10%]">
-                  <p>R$29,90</p>
-                </div>
-                <div className="w-[50%] flex justify-end pr-[10%]">
-                  <i class="bi bi-fire text-6xl text-pink-500"></i>
-                </div>
-              </div>
-            </div>
-            <div className="h-[25%]">
-              <div className="p-3 SFMed text-sm">
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Acesso por 1 ano</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Opção de editar</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Todos temas liberados</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Todos módulos liberados</p>
-                </div>
-              </div>
-            </div>
-            <div className="h-[25%] flex justify-center items-center">
-              <button
-                onClick="#"
-                className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-              >
-                Escolher plano
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="flex flex-col items-center lg:w-[20%] py-4">
-        <div className="border-1 border-pink-600 w-full lg:w-[20vw] h-[40vh] lg:max-w-[330px] max-h-[370px] flex justify-center rounded-xl">
-          <div className="w-[100%] h-[100%]">
-            <div className="h-[25%] items-center flex justify-center">
-              <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                Plano Vitalício
-              </p>
-            </div>
-            <div className="h-[25%]">
-              <div className="text-4xl SFBold py-5 flex w-[100%]">
-                <div className="w-[50%] flex justify-start items-center pl-[10%]">
-                  <p>R$49,90</p>
-                </div>
-                <div className="w-[50%] flex justify-end pr-[10%]">
-                  <i class="bi bi-calendar-heart-fill text-6xl text-pink-500"></i>
-                </div>
-              </div>
-            </div>
-            <div className="h-[25%]">
-              <div className="p-3 SFMed text-sm">
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Acesso vitalício</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Opção de editar</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Todos temas liberados</p>
-                </div>
-                <div className="flex">
-                  <i class="bi bi-check-circle-fill pr-4"></i>
-                  <p>Todos módulos liberados</p>
-                </div>
-              </div>
-            </div>
-            <div className="h-[25%] justify-center items-center flex">
-              <button
-                onClick="#"
-                className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
-              >
-                Escolher plano
-              </button>
-            </div>
-          </div>
+        <div className="absolute bottom-10 flex justify-center w-full">
+          <button
+            onClick="#"
+            className="border-1 rounded-xl p-2 SFReg hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
+          >
+            Escolher Plano
+          </button>
         </div>
       </div>
     </div>
   );
 };
 
-export default Cards;
+export default NewCard;

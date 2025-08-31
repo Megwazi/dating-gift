@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import Typewriter from "./Typewritter";
-import Cards from "./Cards";
 import HeaderItems from "./HeaderItems";
-import NewCard from "./newCard";
+import NewCard from "./Cards";
 
 function App() {
   const [show, setShow] = useState(false);
