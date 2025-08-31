@@ -1,4 +1,4 @@
-function Cards() {
+const Cards = (props) => {
   return (
     <div className="pt-10 px-[15%] lg:flex lg:justify-evenly">
       <div className="flex flex-col items-center lg:w-[20%] py-4">
@@ -6,7 +6,7 @@ function Cards() {
           <div className="w-[100%] h-[100%]">
             <div className="h-[25%] items-center flex justify-center">
               <p className="text-center border-b border-dotted SFReg w-full pb-4">
-                Plano Econômico
+                {props.valor}
               </p>
             </div>
             <div className="h-[25%]">
@@ -152,6 +152,6 @@ function Cards() {
       </div>
     </div>
   );
-}
+};
 
 export default Cards;

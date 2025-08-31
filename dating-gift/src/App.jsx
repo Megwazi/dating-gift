@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import searchGif from "./assets/img/textGif.gif";
 import Typewriter from "./Typewritter";
 import Cards from "./Cards";
 import HeaderItems from "./HeaderItems";
+import NewCard from "./newCard";
 
 function App() {
   const [show, setShow] = useState(false);
@@ -159,7 +159,54 @@ function App() {
           <div className="flex justify-center">
             <div className=" w-[15%] border-t border-pink-600"></div>
           </div>
-          <Cards />
+          <div className="py-6 ">
+            {/*
+            bi bi-check-circle = Positivo
+            bi bi-x-circle = Negativo
+            */}
+            <div className="pb-5">
+              <NewCard
+                titulo="Plano Econômico"
+                valor="19,90"
+                icone="bi bi-tag-fill"
+                desc1="Acesso por 1 semana"
+                desc2="Opção de editar"
+                desc3="Todos modelos liberados"
+                iconOp1="bi bi-x-circle"
+                desc4="Todos módulos liberados"
+                iconOp2=""
+                desc5=""
+              />
+            </div>
+            <div className="pb-5">
+              <NewCard
+                titulo="Plano Padrão"
+                valor="29,90"
+                icone="bi bi-fire"
+                desc1="Acesso por 3 meses"
+                desc2="Opção de editar"
+                desc3="Todos modelos liberados"
+                iconOp1="bi bi-check-circle"
+                desc4="Todos módulos liberados"
+                iconOp2=""
+                desc5=""
+              />
+            </div>
+            <div className="pb-5">
+              <NewCard
+                titulo="Plano Vitalício"
+                valor="49,90"
+                icone="bi bi-arrow-through-heart-fill"
+                desc1="Acesso vitalício"
+                desc2="Opção de editar"
+                desc3="Todos modelos liberados"
+                iconOp1="bi bi-check-circle"
+                desc4="Todos módulos liberados"
+                iconOp2="bi bi-check-circle"
+                desc5="Opções exclusivas de personalização"
+              />
+            </div>
+          </div>
         </section>
       </body>
     </>
