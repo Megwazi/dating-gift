@@ -38,7 +38,7 @@ const NewCard = (props) => {
           <div className="w-[50%] h-[5vh] ">
             <button
               onClick="#"
-              className="border-1 rounded-xl p-2 h-full w-full SFReg text-[100%] hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
+              className="border-1 rounded-xl h-full w-full SFReg text-[100%] hover:cursor-pointer hover:border-pink-600 transition ease-in-out"
             >
               Escolher Plano
             </button>
