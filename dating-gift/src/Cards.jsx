@@ -1,7 +1,7 @@
 const NewCard = (props) => {
   return (
     <div className="px-[5vw]">
-      <div className="relative border-2 rounded-2xl border-pink-600 h-[40vh]">
+      <div className="relative border-2 rounded-2xl border-pink-600 h-[45vh]">
         <div className="text-center py-[1vh] border-b-1 border-dotted">
           <p className="text-base SFReg">{props.titulo}</p>
         </div>
