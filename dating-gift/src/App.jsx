@@ -79,21 +79,33 @@ function App() {
             </div>
           </div>
         </div>
-        <div className="md:flex justify-center pt-7">
-          <div className="flex md:w-[40%] w-[80%] px-4 md:px-0">
-            <p className="SFBold md:text-[1.5vw]">
+
+        <div className="flex flex-col pt-7">
+          <div className="px-3 pb-3">
+            <p className="SFReg text-[3vw] ml-auto self-end text-right w-[80%] px-4 md:px-0 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
               Já pensou em surpreender seu amor com um presente digital único?
-              Crie um site personalizado do relacionamento de vocês, cheio de
-              fotos, memórias e carinho em cada detalhe.{" "}
             </p>
           </div>
-          <div className="flex w-[30%] bg-gray-900 rounded-l-3xl rounded-tr-3xl p-4">
-            <p className="SFThin text-2xl">
-              "O presente mais precioso que você pode dar a alguém é o seu tempo
-              e atenção.” <br />
-              <br /> - (Autor desconhecido)
+          <div className="px-3 pb-3">
+            <p className="SFReg text-[3vw] self-start text-left w-[80%] px-4 md:px-0 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
+              Já, mas não tenho conhecimento nenhum com <b>programação</b>.
             </p>
           </div>
+          <div className="px-3 pb-3">
+            <p className="SFReg text-[3vw] ml-auto self-end text-right w-[70%] px-4 md:px-0 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
+              Crie um site personalizado do relacionamento de vocês, é fácil,
+              rápido e ultra personalizável.
+            </p>
+          </div>
+          <div className="px-3 pb-5">
+            <p className="SFReg text-[3vw] self-start text-left w-fit px-4 md:px-0 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
+              E como faço isso?
+            </p>
+          </div>
+        </div>
+
+        <div className="flex justify-center">
+          <div className=" w-[90%]  border-t border-pink-600"></div>
         </div>
 
         <section id="modelos">
@@ -158,7 +170,7 @@ function App() {
           <div className="flex justify-center">
             <div className=" w-[15%] border-t border-pink-600"></div>
           </div>
-          <div className="py-6 lg:flex">
+          <div className="py-6 lg:flex lg:justify-center">
             {/*
             bi bi-check-circle = Positivo
             bi bi-x-circle = Negativo
@@ -191,6 +203,8 @@ function App() {
                 desc5=""
               />
             </div>
+          </div>
+          <div className="lg:justify-center lg:flex">
             <div className="pb-5">
               <NewCard
                 titulo="Plano Vitalício"
