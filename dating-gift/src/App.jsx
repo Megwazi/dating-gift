@@ -82,7 +82,7 @@ function App() {
 
         <div className="flex flex-col pt-7">
           <div className="px-3 pb-3">
-            <p className="SFReg text-[3vw] ml-auto self-end text-right w-[80%] px-4 md:px-0 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
+            <p className="SFReg text-[3vw] ml-auto self-end text-right w-[70%] px-4 md:px-0 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
               Já pensou em surpreender seu amor com um presente digital único?
             </p>
           </div>
