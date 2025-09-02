@@ -145,8 +145,8 @@ function App() {
             </div>
           </div>
           <div className="flex px-6 justify-evenly">
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
+            <div className="flex flex-col items-center w-[80%]">
+              <div className="bg-gray-700 w-[80vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
                 <p className="text-white">Placeholder</p>
               </div>
               <p className="my-2 text-lg SFMed text-center text-white">
