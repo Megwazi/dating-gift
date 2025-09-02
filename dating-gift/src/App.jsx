@@ -80,25 +80,25 @@ function App() {
           </div>
         </div>
 
-        <div className="flex flex-col pt-7">
+        <div className="flex flex-col pt-7 text-[3vw] md:text-[1.8vw] md:px-[10%] lg:text-[1vw] lg:px-[25%]">
           <div className="px-3 pb-3">
-            <p className="SFReg text-[3vw] ml-auto self-end text-right w-[70%] px-4 md:px-0 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
+            <p className="SFReg ml-auto self-end text-right w-[70%] md:w-fit px-4 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
               Já pensou em surpreender seu amor com um presente digital único?
             </p>
           </div>
           <div className="px-3 pb-3">
-            <p className="SFReg text-[3vw] self-start text-left w-[80%] px-4 md:px-0 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
+            <p className="SFReg self-start text-left w-[80%] md:w-fit px-4 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
               Já, mas não tenho conhecimento nenhum com <b>programação</b>.
             </p>
           </div>
           <div className="px-3 pb-3">
-            <p className="SFReg text-[3vw] ml-auto self-end text-right w-[70%] px-4 md:px-0 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
+            <p className="SFReg ml-auto self-end text-right w-[70%] md:w-fit px-4 bg-[#1D89FE] rounded-tr-3xl rounded-l-3xl py-2">
               Crie um site personalizado do relacionamento de vocês, é fácil,
               rápido e ultra personalizável.
             </p>
           </div>
           <div className="px-3">
-            <p className="SFReg text-[3vw] self-start text-left w-fit px-4 md:px-0 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
+            <p className="SFReg self-start text-left w-fit px-4 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
               E como faço isso?
             </p>
           </div>
@@ -108,39 +108,33 @@ function App() {
           <div className=" w-[90%] border-t border-pink-600"></div>
         </div>
 
-        <div className="px-[15%] SFMed">
-          <div className="flex items-center">
-            <i className="bi bi-1-square text-3xl text-pink-600"></i>
-            <p className="flex-1 text-center">Escolha um dos modelos</p>
-          </div>
+        <div className="px-[10%] md:px-[20%] SFMed">
+          <div className="grid grid-cols-[auto,1fr] gap-y-4 items-center">
+            <i className="bi bi-1-square text-3xl md:text-4xl lg:text-5xl text-pink-600"></i>
+            <p className="lg:text-2xl text-nowrap">Escolha um dos modelos</p>
 
-          <div className="flex justify-center">
-            <i className="bi bi-arrow-down"></i>
-          </div>
+            <div className="col-span-2 flex justify-center">
+              <i className="bi bi-arrow-down"></i>
+            </div>
 
-          <div className="flex items-center">
-            <i className="bi bi-2-square text-3xl text-pink-600"></i>
-            <p className="flex-1 text-center">Escolha um dos planos</p>
-          </div>
+            <i className="bi bi-2-square text-3xl md:text-4xl lg:text-5xl text-pink-600"></i>
+            <p className="lg:text-2xl text-nowrap">Escolha um dos planos</p>
 
-          <div className="flex justify-center">
-            <i className="bi bi-arrow-down"></i>
-          </div>
+            <div className="col-span-2 flex justify-center">
+              <i className="bi bi-arrow-down"></i>
+            </div>
 
-          <div className="flex items-center">
-            <i className="bi bi-3-square text-3xl text-pink-600"></i>
-            <p className="flex-1 text-center">
+            <i className="bi bi-3-square text-3xl md:text-4xl lg:text-5xl text-pink-600"></i>
+            <p className="lg:text-2xl text-nowrap">
               Personalize do <b>seu</b> jeito
             </p>
-          </div>
 
-          <div className="flex justify-center">
-            <i className="bi bi-arrow-down flex-1 text-center"></i>
-          </div>
+            <div className="col-span-2 flex justify-center">
+              <i className="bi bi-arrow-down"></i>
+            </div>
 
-          <div className="flex items-center">
-            <i className="bi bi-4-square text-3xl text-pink-600"></i>
-            <p className="flex-1 text-center">Receba o link pelo e-mail</p>
+            <i className="bi bi-4-square text-3xl md:text-4xl lg:text-5xl text-pink-600"></i>
+            <p className="lg:text-2xl text-nowrap">Receba o link pelo e-mail</p>
           </div>
         </div>
 
@@ -206,7 +200,7 @@ function App() {
           <div className="flex justify-center">
             <div className=" w-[15%] border-t border-pink-600"></div>
           </div>
-          <div className="py-6 lg:flex lg:justify-center">
+          <div className="py-6 md:flex md:justify-center">
             {/*
             bi bi-check-circle = Positivo
             bi bi-x-circle = Negativo
@@ -240,7 +234,7 @@ function App() {
               />
             </div>
           </div>
-          <div className="lg:justify-center lg:flex">
+          <div className="md:justify-center md:flex">
             <div className="pb-5">
               <NewCard
                 titulo="Plano Vitalício"

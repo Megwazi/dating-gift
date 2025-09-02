@@ -6,9 +6,9 @@ const NewCard = (props) => {
           <p className="text-base SFReg">{props.titulo}</p>
         </div>
         <div className="flex gap-[25%] justify-center h-[10vh] items-center">
-          <p className="text-[10vw] lg:text-4xl SFBold">R${props.valor}</p>
+          <p className="text-[10vw] md:text-4xl SFBold">R${props.valor}</p>
 
-          <p className="text-[10vw] lg:text-4xl">
+          <p className="text-[10vw] md:text-4xl">
             <i className={props.icone}></i>
           </p>
         </div>
