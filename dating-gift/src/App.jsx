@@ -157,6 +157,8 @@ function App() {
                 declarar seu amor de forma fofa e charmosa.
               </p>
             </div>
+            {/*
+              
 
             <div className="flex flex-col items-center w-[20%]">
               <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
@@ -183,6 +185,7 @@ function App() {
                 compartilham aventuras dentro e fora do mundo do Minecraft.
               </p>
             </div>
+          */}
           </div>
           <div className="flex justify-center py-5">
             <button
