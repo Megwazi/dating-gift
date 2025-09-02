@@ -12,7 +12,7 @@ function App() {
 
   return (
     <>
-      <header className="pb-24">
+      <header className="pb-14">
         <HeaderItems />
       </header>
 
@@ -25,7 +25,7 @@ function App() {
             </h1>
             <div className="SFBold md:text-[2vw] pl-5">
               <div className="flex">
-                <i class="bi bi-check-square  text-pink-600 mr-5"></i>
+                <i class="bi bi-check-square text-pink-600 mr-5"></i>
                 <p
                   className={`transition-opacity duration-2000 delay-200 ${
                     show ? "opacity-100" : "opacity-0"
@@ -97,15 +97,51 @@ function App() {
               rápido e ultra personalizável.
             </p>
           </div>
-          <div className="px-3 pb-5">
+          <div className="px-3">
             <p className="SFReg text-[3vw] self-start text-left w-fit px-4 md:px-0 bg-[#26252A] rounded-tl-3xl rounded-r-3xl py-2">
               E como faço isso?
             </p>
           </div>
         </div>
 
-        <div className="flex justify-center">
-          <div className=" w-[90%]  border-t border-pink-600"></div>
+        <div className="flex justify-center py-5">
+          <div className=" w-[90%] border-t border-pink-600"></div>
+        </div>
+
+        <div className="px-[15%] SFMed">
+          <div className="flex items-center">
+            <i className="bi bi-1-square text-3xl text-pink-600"></i>
+            <p className="flex-1 text-center">Escolha um dos modelos</p>
+          </div>
+
+          <div className="flex justify-center">
+            <i className="bi bi-arrow-down"></i>
+          </div>
+
+          <div className="flex items-center">
+            <i className="bi bi-2-square text-3xl text-pink-600"></i>
+            <p className="flex-1 text-center">Escolha um dos planos</p>
+          </div>
+
+          <div className="flex justify-center">
+            <i className="bi bi-arrow-down"></i>
+          </div>
+
+          <div className="flex items-center">
+            <i className="bi bi-3-square text-3xl text-pink-600"></i>
+            <p className="flex-1 text-center">
+              Personalize do <b>seu</b> jeito
+            </p>
+          </div>
+
+          <div className="flex justify-center">
+            <i className="bi bi-arrow-down flex-1 text-center"></i>
+          </div>
+
+          <div className="flex items-center">
+            <i className="bi bi-4-square text-3xl text-pink-600"></i>
+            <p className="flex-1 text-center">Receba o link pelo e-mail</p>
+          </div>
         </div>
 
         <section id="modelos">
