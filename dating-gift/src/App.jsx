@@ -5,7 +5,7 @@ import Temas from "./Temas";
 function App() {
   return (
     <Routes>
-      <Route path="/inicio" element={<LandingPage />} />
+      <Route path="/" element={<LandingPage />} />
       <Route path="/temas" element={<Temas />} />
     </Routes>
   );
