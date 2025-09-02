@@ -200,7 +200,7 @@ function App() {
           <div className="flex justify-center">
             <div className=" w-[15%] border-t border-pink-600"></div>
           </div>
-          <div className="py-6 md:flex md:justify-center">
+          <div className="pt-6 md:flex md:justify-center">
             {/*
             bi bi-check-circle = Positivo
             bi bi-x-circle = Negativo
