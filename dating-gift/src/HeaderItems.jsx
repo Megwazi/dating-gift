@@ -7,7 +7,7 @@ function HeaderItems() {
             href="#inicio"
             className="transition easy-in-out hover:text-pink-400"
           >
-            Inicio
+            Início
           </a>
           <a
             href="#modelos"
