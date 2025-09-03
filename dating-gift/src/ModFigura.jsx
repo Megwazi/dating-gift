@@ -1,9 +1,9 @@
 import { useState } from "react";
 
 // Supondo que você tenha suas figuras em /src/assets/
-import fig1 from "./assets/figures/fig1.png";
-import fig2 from "./assets/figures/fig2.png";
-import fig3 from "./assets/figures/fig3.png";
+import fig1 from "./assets/figures/kitty1.png";
+import fig2 from "./assets/figures/kitty2.png";
+import fig3 from "./assets/figures/kitty3.png";
 
 const figuras = [fig1, fig2, fig3];
 

@@ -1,10 +1,9 @@
 import { useState, useRef } from "react";
-import fig1 from "./assets/figures/fig1.png";
-import fig2 from "./assets/figures/fig2.png";
-import fig3 from "./assets/figures/fig3.png";
-import fig4 from "./assets/figures/kitty1.png";
+import fig1 from "./assets/figures/kitty1.png";
+import fig2 from "./assets/figures/kitty2.png";
+import fig3 from "./assets/figures/kitty3.png";
 
-const figuras = [fig1, fig2, fig3, fig4];
+const figuras = [fig1, fig2, fig3];
 
 function ModFiguraTextoDir() {
   const [figuraSelecionada, setFiguraSelecionada] = useState(null);
@@ -50,7 +49,7 @@ function ModFiguraTextoDir() {
           value={texto}
           onChange={handleChange}
           placeholder="Escreva aqui..."
-          className="w-full resize-none outline-none SFReg text-sm rounded-lg min-h-[120px] overflow-hidden"
+          className="w-full resize-none outline-none SFReg text-sm min-h-[120px] overflow-hidden"
         />
       </div>
     </div>

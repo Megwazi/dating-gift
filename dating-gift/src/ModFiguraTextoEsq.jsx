@@ -1,7 +1,7 @@
 import { useState, useRef } from "react";
-import fig1 from "./assets/figures/fig1.png";
-import fig2 from "./assets/figures/fig2.png";
-import fig3 from "./assets/figures/fig3.png";
+import fig1 from "./assets/figures/kitty1.png";
+import fig2 from "./assets/figures/kitty2.png";
+import fig3 from "./assets/figures/kitty3.png";
 
 const figuras = [fig1, fig2, fig3];
 
@@ -28,12 +28,12 @@ function ModFiguraTextoDir({ id, onChange }) {
           value={texto}
           onChange={handleChange}
           placeholder="Escreva aqui..."
-          className="w-full resize-none outline-none border p-2 rounded-lg min-h-[120px] overflow-hidden"
+          className="w-full resize-none outline-none SFReg text-sm min-h-[120px] overflow-hidden"
         />
       </div>
 
       {/* Coluna da figura */}
-      <div className="w-1/3 flex flex-col gap-2">
+      <div className="w-1/3 flex flex-col gap-2 bg-pink-300 rounded-2xl p-2">
         {!figuraSelecionada ? (
           <div className="grid grid-cols-3 gap-2">
             {figuras.map((fig, index) => (
