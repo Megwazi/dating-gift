@@ -20,7 +20,7 @@ function ModFiguraTextoDir({ id, onChange }) {
   };
 
   return (
-    <div className="border p-3 rounded-lg flex gap-4 items-start">
+    <div className="rounded-lg flex gap-1 items-start">
       {/* Coluna do texto */}
       <div className="w-2/3">
         <textarea
