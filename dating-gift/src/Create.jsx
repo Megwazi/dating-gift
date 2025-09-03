@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Intro from "./Intro";
 import ModTexto from "./ModTexto";
 import ModImagem from "./ModImagem";
@@ -15,6 +15,10 @@ function Create() {
   const removeModulo = (id) => {
     setModulos(modulos.filter((mod) => mod.id !== id));
   };
+
+  useEffect(() => {
+    window.scrollTo(0, 0); // força scroll pro topo ao entrar na página
+  }, []);
 
   return (
     <>
