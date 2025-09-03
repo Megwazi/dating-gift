@@ -37,7 +37,7 @@ function Create() {
           <select
             value={tipoSelecionado}
             onChange={(e) => setTipoSelecionado(e.target.value)}
-            className="flex-1 p-2 border border-pink-600 rounded-lg outline-none h-full SFReg"
+            className="flex-1 p-3 border border-pink-600 rounded-lg outline-none text-base h-12 SFMed"
           >
             <option value="texto">Texto</option>
             <option value="imagem">Imagem</option>
@@ -47,7 +47,7 @@ function Create() {
           </select>
           <button
             onClick={addModulo}
-            className="SFReg border border-pink-600 px-4 py-2 rounded-lg transition hover:bg-pink-600 hover:text-white h-full"
+            className="SFMed border border-pink-600 px-4 py-2 rounded-lg transition hover:bg-pink-600 hover:text-white h-full"
           >
             Adicionar módulo
           </button>
