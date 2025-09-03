@@ -51,11 +51,10 @@ function Create() {
             <option value="texto">Texto</option>
             <option value="imagem">Imagem</option>
             <option value="figura">Figura</option>
+            <option value="texto-figura-esq">Texto com figura à direita</option>
             <option value="texto-figura-dir">
               Texto com figura à esquerda
             </option>
-            <option value="texto-figura-esq">Texto com figura à direita</option>
-            <option value="musica">Música</option>
           </select>
           <button
             onClick={addModulo}
