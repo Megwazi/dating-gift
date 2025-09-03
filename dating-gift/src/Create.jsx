@@ -12,26 +12,28 @@ function Create() {
     setModulos([...modulos, { tipo: tipoSelecionado, id: Date.now() }]);
   };
 
+  const removeModulo = (id) => {
+    setModulos(modulos.filter((mod) => mod.id !== id));
+  };
+
   return (
     <>
       <Intro />
       <div className="min-h-screen flex flex-col items-center bg-white p-4">
-        {/* Título */}
         <div className="w-[375px] max-w-full mb-6">
-          <div className="border-2 p-3 rounded-2xl">
+          <div className="border p-3 rounded-2xl">
             <input
-              className="w-full text-center SFReg outline-none"
+              className="w-full text-center SFBold outline-none"
               placeholder="Insira um título"
             />
           </div>
         </div>
 
-        {/* Seleção de tipo do módulo */}
         <div className="w-[375px] max-w-full flex mb-4 items-center gap-2">
           <select
             value={tipoSelecionado}
             onChange={(e) => setTipoSelecionado(e.target.value)}
-            className="flex-1 p-2 border rounded-lg outline-none"
+            className="flex-1 p-2 border border-pink-600 rounded-lg outline-none h-full SFReg"
           >
             <option value="texto">Texto</option>
             <option value="imagem">Imagem</option>
@@ -41,23 +43,28 @@ function Create() {
           </select>
           <button
             onClick={addModulo}
-            className="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700"
+            className="SFReg border border-pink-600 px-4 py-2 rounded-lg transition hover:bg-pink-600 hover:text-white h-full"
           >
             Adicionar módulo
           </button>
         </div>
 
-        {/* Lista de módulos */}
         <div className="w-[375px] max-w-full flex flex-col gap-4">
-          {modulos.map((mod) =>
-            mod.tipo === "texto" ? (
-              <ModTexto key={mod.id} id={mod.id} />
-            ) : mod.tipo === "imagem" ? (
-              <ModImagem key={mod.id} id={mod.id} />
-            ) : mod.tipo === "figura" ? (
-              <ModFigura key={mod.id} id={mod.id} />
-            ) : null
-          )}
+          {modulos.map((mod) => (
+            <div key={mod.id} className="relative">
+              {mod.tipo === "texto" && <ModTexto id={mod.id} />}
+              {mod.tipo === "imagem" && <ModImagem id={mod.id} />}
+              {mod.tipo === "figura" && <ModFigura id={mod.id} />}
+
+              {/* Botão de remover módulo */}
+              <button
+                onClick={() => removeModulo(mod.id)}
+                className="absolute top-2 right-2 bg-red-500 text-white px-2 py-1 rounded-full transition hover:bg-red-600"
+              >
+                <i class="bi bi-trash"></i>
+              </button>
+            </div>
+          ))}
         </div>
       </div>
     </>

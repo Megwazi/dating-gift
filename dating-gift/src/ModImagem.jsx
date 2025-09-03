@@ -13,7 +13,7 @@ function ModImagem({ id, onChange }) {
   };
 
   return (
-    <div className="border p-3 rounded-lg bg-gray-100 text-black flex flex-col items-center gap-2">
+    <div className="p-3 rounded-lg bg-gray-100 text-black flex flex-col items-center gap-2">
       {imagem ? (
         <img
           src={imagem}

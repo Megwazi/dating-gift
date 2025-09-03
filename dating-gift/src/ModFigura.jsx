@@ -16,7 +16,7 @@ function ModFigura({ id, onChange }) {
   };
 
   return (
-    <div className="border p-3 rounded-lg bg-gray-100 text-black flex flex-col items-center gap-2">
+    <div className="p-3 rounded-lg bg-gray-100 text-black flex flex-col items-center gap-2">
       {selecionada ? (
         <img
           src={selecionada}
@@ -33,7 +33,7 @@ function ModFigura({ id, onChange }) {
                 src={fig}
                 alt={`figura ${index + 1}`}
                 onClick={() => handleSelect(fig)}
-                className="w-20 h-20 object-contain rounded-md cursor-pointer hover:border-2 hover:border-pink-600"
+                className="w-20 h-20 object-contain rounded-md cursor-pointer transition duration 300 ease-in-out hover:border-2 hover:border-pink-600"
               />
             ))}
           </div>

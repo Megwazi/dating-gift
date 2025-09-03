@@ -1,20 +1,23 @@
-import { useState } from "react";
+import { useRef } from "react";
 
 function ModTexto({ id, onChange }) {
-  const [valor, setValor] = useState("");
+  const textareaRef = useRef(null);
 
   const handleChange = (e) => {
-    setValor(e.target.value);
-    if (onChange) onChange(id, e.target.value); // envia pro pai se quiser armazenar
+    const ta = textareaRef.current;
+    ta.style.height = "auto";
+    ta.style.height = ta.scrollHeight + "px";
+
+    if (onChange) onChange(id, e.target.value); // envia pro pai
   };
 
   return (
-    <div className="border p-3 rounded-lg bg-gray-100 text-black">
+    <div className="p-3 rounded-lg bg-gray-100 text-black flex flex-col gap-2">
       <textarea
-        value={valor}
+        ref={textareaRef}
         onChange={handleChange}
-        placeholder="Digite seu texto aqui..."
-        className="w-full h-24 p-2 rounded-md resize-none outline-none border border-gray-300 focus:border-pink-600 transition-colors"
+        placeholder="Digite seu texto..."
+        className="w-full resize-none overflow-hidden p-2 rounded-md outline-none"
       />
     </div>
   );
