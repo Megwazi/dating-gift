@@ -4,8 +4,11 @@ import { useState } from "react";
 import fig1 from "./assets/figures/kitty1.png";
 import fig2 from "./assets/figures/kitty2.png";
 import fig3 from "./assets/figures/kitty3.png";
+import fig4 from "./assets/figures/my1.png";
+import fig5 from "./assets/figures/my2.png";
+import fig6 from "./assets/figures/my3.png";
 
-const figuras = [fig1, fig2, fig3];
+const figuras = [fig1, fig2, fig3, fig4, fig5, fig6];
 
 function ModFigura({ id, onChange }) {
   const [selecionada, setSelecionada] = useState(null);
@@ -26,7 +29,7 @@ function ModFigura({ id, onChange }) {
       ) : (
         <>
           <p className="text-gray-500">Escolha uma figura</p>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2 justify-center">
             {figuras.map((fig, index) => (
               <img
                 key={index}

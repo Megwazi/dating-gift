@@ -2,8 +2,11 @@ import { useState, useRef } from "react";
 import fig1 from "./assets/figures/kitty1.png";
 import fig2 from "./assets/figures/kitty2.png";
 import fig3 from "./assets/figures/kitty3.png";
+import fig4 from "./assets/figures/my1.png";
+import fig5 from "./assets/figures/my2.png";
+import fig6 from "./assets/figures/my3.png";
 
-const figuras = [fig1, fig2, fig3];
+const figuras = [fig1, fig2, fig3, fig4, fig5, fig6];
 
 function ModFiguraTextoDir() {
   const [figuraSelecionada, setFiguraSelecionada] = useState(null);
