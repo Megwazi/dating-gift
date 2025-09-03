@@ -1,0 +1,46 @@
+import { useState } from "react";
+
+// Supondo que você tenha suas figuras em /src/assets/
+import fig1 from "./assets/figures/fig1.png";
+import fig2 from "./assets/figures/fig2.png";
+import fig3 from "./assets/figures/fig3.png";
+
+const figuras = [fig1, fig2, fig3];
+
+function ModFigura({ id, onChange }) {
+  const [selecionada, setSelecionada] = useState(null);
+
+  const handleSelect = (figura) => {
+    setSelecionada(figura);
+    if (onChange) onChange(id, figura); // envia para o pai
+  };
+
+  return (
+    <div className="border p-3 rounded-lg bg-gray-100 text-black flex flex-col items-center gap-2">
+      {selecionada ? (
+        <img
+          src={selecionada}
+          alt="selecionada"
+          className="max-w-full max-h-64 rounded-md object-contain"
+        />
+      ) : (
+        <>
+          <p className="text-gray-500">Escolha uma figura</p>
+          <div className="flex gap-2">
+            {figuras.map((fig, index) => (
+              <img
+                key={index}
+                src={fig}
+                alt={`figura ${index + 1}`}
+                onClick={() => handleSelect(fig)}
+                className="w-20 h-20 object-contain rounded-md cursor-pointer hover:border-2 hover:border-pink-600"
+              />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+export default ModFigura;

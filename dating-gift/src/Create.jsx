@@ -1,6 +1,8 @@
 import { useState } from "react";
 import Intro from "./Intro";
 import ModTexto from "./ModTexto";
+import ModImagem from "./ModImagem";
+import ModFigura from "./ModFigura";
 
 function Create() {
   const [modulos, setModulos] = useState([]);
@@ -48,7 +50,13 @@ function Create() {
         {/* Lista de módulos */}
         <div className="w-[375px] max-w-full flex flex-col gap-4">
           {modulos.map((mod) =>
-            mod.tipo === "texto" ? <ModTexto key={mod.id} id={mod.id} /> : null
+            mod.tipo === "texto" ? (
+              <ModTexto key={mod.id} id={mod.id} />
+            ) : mod.tipo === "imagem" ? (
+              <ModImagem key={mod.id} id={mod.id} />
+            ) : mod.tipo === "figura" ? (
+              <ModFigura key={mod.id} id={mod.id} />
+            ) : null
           )}
         </div>
       </div>
