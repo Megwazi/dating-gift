@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 
 function Intro({ onFinish }) {
-  const [show, setShow] = useState(false); // controla texto
-  const [bgWhite, setBgWhite] = useState(false); // controla bg
-  const [done, setDone] = useState(false); // controla remoção do DOM
+  const [show, setShow] = useState(false);
+  const [bgWhite, setBgWhite] = useState(false);
+  const [done, setDone] = useState(false);
 
   useEffect(() => {
     setShow(true);
@@ -12,7 +12,6 @@ function Intro({ onFinish }) {
       setShow(false);
       setBgWhite(true);
 
-      // espera a transição de fade-out terminar (1s)
       setTimeout(() => {
         setDone(true);
         if (onFinish) onFinish();
@@ -22,7 +21,7 @@ function Intro({ onFinish }) {
     return () => clearTimeout(timer);
   }, []);
 
-  if (done) return null; // remove do DOM
+  if (done) return null;
 
   return (
     <div
