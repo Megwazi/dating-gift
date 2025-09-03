@@ -3,6 +3,9 @@ import Intro from "./Intro";
 import ModTexto from "./ModTexto";
 import ModImagem from "./ModImagem";
 import ModFigura from "./ModFigura";
+import ModFiguraTextoDir from "./ModFiguraTextoDir";
+import ModFiguraTextoEsq from "./ModFiguraTextoEsq";
+import { Link } from "react-router-dom";
 
 function Create() {
   const [modulos, setModulos] = useState([]);
@@ -25,6 +28,12 @@ function Create() {
       <Intro />
       <div className="min-h-screen flex flex-col items-center bg-white p-4">
         <div className="w-[375px] max-w-full mb-6">
+          <Link to="/">
+            <div className="flex pb-3 SFBold">
+              <i class="bi bi-arrow-left pr-1 text-pink-600"></i>
+              <p className="text-base self-center">Voltar</p>
+            </div>
+          </Link>
           <div className="border p-3 rounded-2xl">
             <input
               className="w-full text-center SFBold outline-none"
@@ -42,7 +51,10 @@ function Create() {
             <option value="texto">Texto</option>
             <option value="imagem">Imagem</option>
             <option value="figura">Figura</option>
-            <option value="texto-figura">Texto com figura</option>
+            <option value="texto-figura-dir">
+              Texto com figura à esquerda
+            </option>
+            <option value="texto-figura-esq">Texto com figura à direita</option>
             <option value="musica">Música</option>
           </select>
           <button
@@ -59,13 +71,19 @@ function Create() {
               {mod.tipo === "texto" && <ModTexto id={mod.id} />}
               {mod.tipo === "imagem" && <ModImagem id={mod.id} />}
               {mod.tipo === "figura" && <ModFigura id={mod.id} />}
+              {mod.tipo === "texto-figura-dir" && (
+                <ModFiguraTextoDir id={mod.id} />
+              )}
+              {mod.tipo === "texto-figura-esq" && (
+                <ModFiguraTextoEsq id={mod.id} />
+              )}
 
               {/* Botão de remover módulo */}
               <button
                 onClick={() => removeModulo(mod.id)}
-                className="absolute top-2 right-2 bg-red-500 text-white px-2 py-1 rounded-full transition hover:bg-red-600"
+                className="absolute -top-2 -right-2 bg-red-400 text-white rounded-full shadow-md transition hover:bg-red-600 flex items-center justify-center w-6 h-6"
               >
-                <i class="bi bi-trash"></i>
+                <i className="bi bi-trash text-[14px]"></i>
               </button>
             </div>
           ))}
