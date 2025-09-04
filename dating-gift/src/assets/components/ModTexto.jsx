@@ -12,12 +12,12 @@ function ModTexto({ id, onChange }) {
   };
 
   return (
-    <div className="p-3 rounded-lg bg-gray-100 text-black flex flex-col gap-2">
+    <div className="p-3 rounded-lg text-black flex flex-col gap-2">
       <textarea
         ref={textareaRef}
         onChange={handleChange}
         placeholder="Digite seu texto..."
-        className="w-full resize-none overflow-hidden p-2 rounded-md outline-none"
+        className="w-full SFReg resize-none overflow-hidden text-center rounded-md outline-none"
       />
     </div>
   );

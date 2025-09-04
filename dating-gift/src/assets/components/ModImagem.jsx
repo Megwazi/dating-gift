@@ -13,7 +13,7 @@ function ModImagem({ id, onChange }) {
   };
 
   return (
-    <div className="p-3 rounded-lg bg-gray-100 text-black flex flex-col items-center gap-2">
+    <div className="p-3 rounded-lg  text-black flex flex-col items-center gap-2">
       {imagem ? (
         <img
           src={imagem}
@@ -22,7 +22,7 @@ function ModImagem({ id, onChange }) {
         />
       ) : (
         <>
-          <p className="text-gray-500">Nenhuma imagem selecionada</p>
+          <p className="text-gray-500 SFMed">Nenhuma imagem selecionada</p>
           <input
             type="file"
             accept="image/*"

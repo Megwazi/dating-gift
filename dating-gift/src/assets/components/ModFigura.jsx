@@ -18,7 +18,7 @@ function ModFigura({ id, onChange }) {
   };
 
   return (
-    <div className="p-1 rounded-lg bg-pink-300 text-black flex  items-center gap-2">
+    <div className="p-1 rounded-lg bg-pink-300 text-black flex items-center gap-2">
       <div className="border w-full flex justify-center rounded-2xl border-dashed border-white flex-col">
         {selecionada ? (
           <img
@@ -28,7 +28,7 @@ function ModFigura({ id, onChange }) {
           />
         ) : (
           <>
-            <p className="text-gray-500 text-center">Escolha uma figura</p>
+            <p className="SFThin text-white text-center">Escolha uma figura</p>
             <div className="flex flex-wrap gap-2 justify-center">
               {figuras.map((fig, index) => (
                 <img
