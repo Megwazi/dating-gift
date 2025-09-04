@@ -1,10 +1,10 @@
 import { useState, useEffect } from "react";
 import Intro from "./Intro";
-import ModTexto from "./ModTexto";
-import ModImagem from "./ModImagem";
-import ModFigura from "./ModFigura";
-import ModFiguraTextoDir from "./ModFiguraTextoDir";
-import ModFiguraTextoEsq from "./ModFiguraTextoEsq";
+import ModTexto from "./assets/components/ModTexto";
+import ModImagem from "./assets/components/ModImagem";
+import ModFigura from "./assets/components/ModFigura";
+import ModFiguraTextoDir from "./assets/components/ModFiguraTextoDir";
+import ModFiguraTextoEsq from "./assets/components/ModFiguraTextoEsq";
 import { Link } from "react-router-dom";
 
 function Create() {
