@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import Intro from "./Intro";
 import ModTexto from "./assets/components/ModTexto";
+import ModTitulo from "./assets/components/ModTitulo";
 import ModImagem from "./assets/components/ModImagem";
 import ModFigura from "./assets/components/ModFigura";
 import ModFiguraTextoDir from "./assets/components/ModFiguraTextoDir";
@@ -42,32 +43,11 @@ function Create() {
           </div>
         </div>
 
-        <div className="w-[375px] max-w-full flex mb-4 items-center gap-2">
-          <select
-            value={tipoSelecionado}
-            onChange={(e) => setTipoSelecionado(e.target.value)}
-            className="flex-1 p-3 border border-pink-600 rounded-lg outline-none text-base h-12 SFMed"
-          >
-            <option value="texto">Texto</option>
-            <option value="imagem">Imagem</option>
-            <option value="figura">Figura</option>
-            <option value="texto-figura-esq">Texto com figura à direita</option>
-            <option value="texto-figura-dir">
-              Texto com figura à esquerda
-            </option>
-          </select>
-          <button
-            onClick={addModulo}
-            className="SFMed border border-pink-600 px-4 py-2 rounded-lg transition hover:bg-pink-600 hover:text-white h-full"
-          >
-            Adicionar módulo
-          </button>
-        </div>
-
         <div className="w-[375px] max-w-full flex flex-col gap-4">
           {modulos.map((mod) => (
             <div key={mod.id} className="relative">
               {mod.tipo === "texto" && <ModTexto id={mod.id} />}
+              {mod.tipo === "titulo" && <ModTitulo id={mod.id} />}
               {mod.tipo === "imagem" && <ModImagem id={mod.id} />}
               {mod.tipo === "figura" && <ModFigura id={mod.id} />}
               {mod.tipo === "texto-figura-dir" && (
@@ -86,6 +66,28 @@ function Create() {
               </button>
             </div>
           ))}
+        </div>
+        <div className="w-[375px] max-w-full flex mb-4 items-center gap-2">
+          <select
+            value={tipoSelecionado}
+            onChange={(e) => setTipoSelecionado(e.target.value)}
+            className="flex-1 p-3 border border-pink-600 rounded-lg outline-none text-base h-12 SFMed"
+          >
+            <option value="texto">Texto</option>
+            <option value="titulo">Título</option>
+            <option value="imagem">Imagem</option>
+            <option value="figura">Figura</option>
+            <option value="texto-figura-esq">Texto com figura à direita</option>
+            <option value="texto-figura-dir">
+              Texto com figura à esquerda
+            </option>
+          </select>
+          <button
+            onClick={addModulo}
+            className="SFMed border border-pink-600 px-4 py-2 rounded-lg transition hover:bg-pink-600 hover:text-white h-full"
+          >
+            Adicionar módulo
+          </button>
         </div>
       </div>
     </>
