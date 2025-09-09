@@ -36,7 +36,7 @@ function ModFiguraTextoDir({ id, onChange }) {
       </div>
 
       {/* Coluna da figura */}
-      <div className="w-1/3 flex flex-col gap-2 bg-pink-300 rounded-2xl p-1">
+      <div className="w-1/3 flex flex-col gap-2 bg-pink-400 rounded-2xl p-1">
         <div className="border w-full flex justify-center rounded-2xl border-dashed border-white flex-col">
           {!figuraSelecionada ? (
             <div className="grid grid-cols-3 gap-2">

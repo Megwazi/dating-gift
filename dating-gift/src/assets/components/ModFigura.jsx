@@ -18,7 +18,7 @@ function ModFigura({ id, onChange }) {
   };
 
   return (
-    <div className="p-1 rounded-lg bg-pink-300 text-black flex items-center gap-2">
+    <div className="p-1 rounded-lg bg-pink-400 text-black flex items-center gap-2">
       <div className="border w-full flex justify-center rounded-2xl border-dashed border-white flex-col">
         {selecionada ? (
           <img

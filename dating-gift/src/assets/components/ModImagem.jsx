@@ -18,7 +18,7 @@ function ModImagem({ id, onChange }) {
         <img
           src={imagem}
           alt="preview"
-          className="max-w-full max-h-64 rounded-md object-contain"
+          className="max-w-full max-h-64 rounded-md object-contain p-1 border border-pink-400 border-dashed"
         />
       ) : (
         <>

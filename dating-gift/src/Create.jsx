@@ -30,7 +30,7 @@ function Create() {
       <Intro />
 
       {/* Página inteira com cor fixa */}
-      <div className="bg-[#56C3D6]">
+      <div className="bg-[#ffe6f4]">
         <div className="min-h-screen  flex flex-col items-center bg-image">
           {/* Área central com background do CSS */}
           <div className="w-[375px] max-w-full p-4 ">
