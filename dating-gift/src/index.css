@@ -126,3 +126,13 @@ html {
 .group:hover .tooltip-balao {
   opacity: 1; /* group-hover:opacity-100 */
 }
+
+.bg-image {
+  width: 480px; /* largura fixa no desktop */
+  max-width: 100%; /* responsivo: não ultrapassa a tela em mobile */
+  margin: 0 auto; /* centraliza horizontalmente */
+  background-image: url("./assets/img/bg-cute.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: auto;
+}
