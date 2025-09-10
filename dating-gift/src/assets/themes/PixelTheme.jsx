@@ -50,9 +50,9 @@ function PixelTheme() {
                 </div>
               </Link>
 
-              <div className="border border-amber-400 p-3 rounded-2xl">
+              <div className="border border-amber-400 p-3  wood">
                 <input
-                  className="w-full text-center SFBold text-lg outline-none"
+                  className="w-full text-center PixelTxt text-lg outline-none"
                   placeholder="Insira um título"
                   maxLength={30}
                 />

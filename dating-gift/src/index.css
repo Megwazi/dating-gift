@@ -2,9 +2,9 @@
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
 
 @font-face {
-  font-family: "Cut1";
-  src: url("./assets/fonts/ASTAB___.TTF") format("opentype");
-  font-weight: 200;
+  font-family: "Pixel Text";
+  src: url("./assets/fonts/pixeled.ttf") format("opentype");
+  font-weight: 100;
   font-style: normal;
 }
 
@@ -64,8 +64,8 @@
   font-style: normal;
 }
 
-.Cut1 {
-  font-family: "Cut1", sans-serif;
+.PixelTxt {
+  font-family: "Pixel Text", sans-serif;
 }
 
 .Cut2 {
@@ -141,8 +141,8 @@ html {
   width: 480px; /* mantém largura fixa do container */
   max-width: 100%; /* responsivo no mobile */
   margin: 0 auto; /* centraliza horizontalmente */
-  background-image: url("./assets/img/bg-pixel-bottom.png"),
-    url("./assets/img/bg-pixel-top.png");
+  background-image: url("./assets/img/bg-pixel-top.png"),
+    url("./assets/img/bg-pixel-bottom.png");
   background-repeat: no-repeat, repeat-y; /* top não repete, bottom repete verticalmente */
   background-position: top left, bottom left; /* topo no início, bottom no final */
   background-size: auto, auto; /* mantém tamanho original das imagens */
@@ -153,6 +153,12 @@ html {
   margin: 0 auto; /* centraliza horizontalmente */
   background-image: url("./assets/img/model1.png");
   background-repeat: no-repeat;
+  background-position: top left;
+  background-size: contain;
+}
+
+.wood {
+  background-image: url("./assets/img/wood.png");
   background-position: top left;
   background-size: contain;
 }
