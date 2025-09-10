@@ -136,3 +136,23 @@ html {
   background-position: top left;
   background-size: auto;
 }
+
+.combined-bg {
+  width: 480px; /* mantém largura fixa do container */
+  max-width: 100%; /* responsivo no mobile */
+  margin: 0 auto; /* centraliza horizontalmente */
+  background-image: url("./assets/img/bg-pixel-bottom.png"),
+    url("./assets/img/bg-pixel-top.png");
+  background-repeat: no-repeat, repeat-y; /* top não repete, bottom repete verticalmente */
+  background-position: top left, bottom left; /* topo no início, bottom no final */
+  background-size: auto, auto; /* mantém tamanho original das imagens */
+}
+
+.model {
+  max-width: 100%; /* responsivo: não ultrapassa a tela em mobile */
+  margin: 0 auto; /* centraliza horizontalmente */
+  background-image: url("./assets/img/model1.png");
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: contain;
+}

@@ -12,6 +12,7 @@ import { Link } from "react-router-dom";
 function Create() {
   const [modulos, setModulos] = useState([]);
   const [tipoSelecionado, setTipoSelecionado] = useState("texto"); // select inicial
+  const [introFinalizado, setIntroFinalizado] = useState(false);
 
   const addModulo = () => {
     setModulos([...modulos, { tipo: tipoSelecionado, id: Date.now() }]);
@@ -25,15 +26,24 @@ function Create() {
     window.scrollTo(0, 0); // força scroll pro topo ao entrar na página
   }, []);
 
+  // Trava o scroll enquanto o Intro não terminou
+  useEffect(() => {
+    if (!introFinalizado) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "auto";
+    }
+  }, [introFinalizado]);
+
   return (
     <>
-      <Intro />
+      {/* Intro dispara callback quando termina */}
+      <Intro onFinish={() => setIntroFinalizado(true)} />
 
-      {/* Página inteira com cor fixa */}
+      {/* Conteúdo principal permanece visível, mas scroll só libera depois do Intro */}
       <div className="bg-[#ffe6f4]">
-        <div className="min-h-screen  flex flex-col items-center bg-image">
-          {/* Área central com background do CSS */}
-          <div className="w-[375px] max-w-full p-4 ">
+        <div className="min-h-screen flex flex-col items-center bg-image">
+          <div className="w-[480px] max-w-full p-4">
             <Link to="/">
               <div className="flex pb-3 SFBold">
                 <i className="bi bi-arrow-left pr-1 text-pink-400"></i>
@@ -62,13 +72,6 @@ function Create() {
                   {mod.tipo === "texto-figura-esq" && (
                     <ModFiguraTextoEsq id={mod.id} />
                   )}
-
-                  <button
-                    onClick={() => removeModulo(mod.id)}
-                    className="absolute -top-2 -right-2 bg-red-400 text-white rounded-full shadow-md transition hover:bg-red-600 flex items-center justify-center w-6 h-6"
-                  >
-                    <i className="bi bi-trash text-[14px]"></i>
-                  </button>
                 </div>
               ))}
             </div>

@@ -3,6 +3,9 @@ import { Link } from "react-router-dom";
 import Typewriter from "./Typewritter";
 import HeaderItems from "./HeaderItems";
 import NewCard from "./Cards";
+import model1 from "./assets/img/model1.png";
+import model2 from "./assets/img/model2.png";
+import model3 from "./assets/img/model3.png";
 
 function LandingPage() {
   const [show, setShow] = useState(false);
@@ -145,44 +148,62 @@ function LandingPage() {
               <Typewriter />
             </div>
           </div>
-          <div className="flex px-6 justify-evenly">
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-                <p className="text-white">Placeholder</p>
+          <div className="px-6">
+            {/* Wrapper */}
+            <div className="flex md:justify-evenly md:flex-row flex-nowrap overflow-x-auto gap-6 snap-x snap-mandatory">
+              {/* Card 1 */}
+              <div className="flex-shrink-0 flex flex-col items-center w-[80vw] md:w-[20%] snap-center">
+                <div className="flex items-center justify-center rounded-xl overflow-hidden">
+                  <img
+                    src={model1}
+                    alt="Tema Hello Kitty"
+                    className="max-w-full h-auto"
+                  />
+                </div>
+                <p className="my-2 text-lg SFMed text-center text-white">
+                  Tema Fofo
+                </p>
+                <p className="SFReg text-center">
+                  Um tema delicado, inspirado na Hello Kitty, perfeito para
+                  declarar seu amor de forma fofa e charmosa.
+                </p>
               </div>
-              <p className="my-2 text-lg SFMed text-center text-white">
-                Tema Hello Kitty
-              </p>
-              <p className="SFReg text-center">
-                Um tema delicado, inspirado na Hello Kitty, perfeito para
-                declarar seu amor de forma fofa e charmosa.
-              </p>
-            </div>
 
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-                <p className="text-white">Placeholder</p>
+              {/* Card 2 */}
+              <div className="flex-shrink-0 flex flex-col items-center w-[80vw] md:w-[20%] snap-center">
+                <div className="flex items-center justify-center rounded-xl overflow-hidden">
+                  <img
+                    src={model2}
+                    alt="Tema 2"
+                    className="max-w-full h-auto"
+                  />
+                </div>
+                <p className="my-2 text-lg SFMed text-center text-white">
+                  Tema Padrão
+                </p>
+                <p className="SFReg text-center">
+                  Clássico e romântico, com corações e formas clean para
+                  celebrar o amor de maneira elegante.
+                </p>
               </div>
-              <p className="my-2 text-lg SFMed text-center text-white">
-                Tema Padrão
-              </p>
-              <p className="SFReg text-center">
-                Clássico e romântico, com corações e formas clean para celebrar
-                o amor de maneira elegante.
-              </p>
-            </div>
 
-            <div className="flex flex-col items-center w-[20%]">
-              <div className="bg-gray-700 w-[20vw] h-[80vh] max-w-[600px] max-h-[800px] flex items-center justify-center rounded-xl">
-                <p className="text-white">Placeholder</p>
+              {/* Card 3 */}
+              <div className="flex-shrink-0 flex flex-col items-center w-[80vw] md:w-[20%] snap-center">
+                <div className="flex items-center justify-center rounded-xl overflow-hidden">
+                  <img
+                    src={model3}
+                    alt="Tema 3"
+                    className="max-w-full h-auto"
+                  />
+                </div>
+                <p className="mt-2 text-lg SFMed text-center text-white">
+                  Tema Minecraft
+                </p>
+                <p className="SFReg text-center">
+                  Um tema em blocos pixelados, perfeito para casais que
+                  compartilham aventuras dentro e fora do mundo do Minecraft.
+                </p>
               </div>
-              <p className="mt-2 text-lg SFMed text-center text-white">
-                Tema Minecraft
-              </p>
-              <p className="SFReg text-center">
-                Um tema em blocos pixelados, perfeito para casais que
-                compartilham aventuras dentro e fora do mundo do Minecraft.
-              </p>
             </div>
           </div>
           <div className="flex justify-center py-5">

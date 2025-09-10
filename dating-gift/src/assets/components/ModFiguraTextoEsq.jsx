@@ -8,7 +8,7 @@ import fig6 from "../figures/my3.png";
 
 const figuras = [fig1, fig2, fig3, fig4, fig5, fig6];
 
-function ModFiguraTextoDir({ id, onChange }) {
+function ModFiguraTextoEsq({ id, onChange }) {
   const [figuraSelecionada, setFiguraSelecionada] = useState(null);
   const [texto, setTexto] = useState("");
   const textareaRef = useRef(null);
@@ -63,4 +63,4 @@ function ModFiguraTextoDir({ id, onChange }) {
   );
 }
 
-export default ModFiguraTextoDir;
+export default ModFiguraTextoEsq;

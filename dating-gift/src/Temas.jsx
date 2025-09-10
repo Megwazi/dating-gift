@@ -27,6 +27,12 @@ function Temas() {
         >
           debug <i className="bi bi-arrow-right-short"></i>
         </Link>
+        <Link
+          to="/pixel"
+          className="SFReg p-3 rounded-2xl border border-pink-600 transition ease-in-out duration-200 hover:cursor-pointer hover:-translate-y-1 hover:scale-110"
+        >
+          debug <i className="bi bi-arrow-right-short"></i>
+        </Link>
       </div>
     </>
   );
