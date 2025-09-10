@@ -158,7 +158,14 @@ html {
 }
 
 .wood {
-  background-image: url("./assets/img/wood.png");
+  background-image: url("./assets/img/wood2.png");
   background-position: top left;
   background-size: contain;
+}
+
+.woodRepeat {
+  background-image: url("./assets/img/wood2.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: auto;
 }

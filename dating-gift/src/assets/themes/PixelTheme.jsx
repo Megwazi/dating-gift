@@ -66,10 +66,20 @@ function PixelTheme() {
                     {mod.tipo === "imagem" && <ModImagem id={mod.id} />}
                     {mod.tipo === "figura" && <ModFigura id={mod.id} />}
                     {mod.tipo === "texto-figura-dir" && (
-                      <ModFiguraTextoDir id={mod.id} />
+                      <ModFiguraTextoDir
+                        id={mod.id}
+                        bgColor="wood"
+                        borderColor="border-white border-2"
+                        bgTxt="woodRepeat p-2 PixelTxt text-black rounded-lg border-2 leading-relaxed"
+                      />
                     )}
                     {mod.tipo === "texto-figura-esq" && (
-                      <ModFiguraTextoEsq id={mod.id} />
+                      <ModFiguraTextoEsq
+                        id={mod.id}
+                        bgColor="wood"
+                        borderColor="border-white border-2"
+                        bgTxt="woodRepeat p-2 PixelTxt text-black rounded-lg border-2 leading-relaxed"
+                      />
                     )}
                   </div>
                 ))}

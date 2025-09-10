@@ -8,7 +8,13 @@ import fig6 from "../figures/my3.png";
 
 const figuras = [fig1, fig2, fig3, fig4, fig5, fig6];
 
-function ModFiguraTextoDir() {
+function ModFiguraTextoDir({
+  id,
+  onChange,
+  bgColor = "bg-pink-400",
+  borderColor = "border-white",
+  bgTxt = "",
+}) {
   const [figuraSelecionada, setFiguraSelecionada] = useState(null);
   const [texto, setTexto] = useState("");
   const textareaRef = useRef(null);
@@ -18,13 +24,17 @@ function ModFiguraTextoDir() {
     ta.style.height = "auto"; // reseta altura
     ta.style.height = ta.scrollHeight + "px"; // ajusta conforme conteúdo
     setTexto(e.target.value);
+
+    if (onChange) onChange(id, e.target.value);
   };
 
   return (
     <div className="rounded-lg flex gap-1 items-start">
       {/* Coluna da figura */}
-      <div className="w-1/3 flex flex-col gap-2 bg-pink-400 rounded-2xl p-1">
-        <div className="border w-full flex justify-center rounded-2xl border-dashed border-white">
+      <div className={`w-1/3 flex flex-col gap-2 ${bgColor} rounded-2xl p-1`}>
+        <div
+          className={`border w-full flex justify-center rounded-2xl border-dashed ${borderColor}`}
+        >
           {!figuraSelecionada ? (
             <div className="grid grid-cols-3 gap-2">
               {figuras.map((fig, index) => (
@@ -50,11 +60,12 @@ function ModFiguraTextoDir() {
       {/* Coluna do texto */}
       <div className="w-2/3">
         <textarea
+          spellCheck="false"
           ref={textareaRef}
           value={texto}
           onChange={handleChange}
           placeholder="Escreva aqui..."
-          className="w-full resize-none outline-none SFReg text-sm min-h-[120px] overflow-hidden"
+          className={`w-full resize-none outline-none text-sm min-h-[120px] overflow-hidden ${bgTxt}`}
         />
       </div>
     </div>

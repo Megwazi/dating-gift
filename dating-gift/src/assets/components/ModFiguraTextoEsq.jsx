@@ -8,7 +8,13 @@ import fig6 from "../figures/my3.png";
 
 const figuras = [fig1, fig2, fig3, fig4, fig5, fig6];
 
-function ModFiguraTextoEsq({ id, onChange }) {
+function ModFiguraTextoEsq({
+  id,
+  onChange,
+  bgColor = "bg-pink-400",
+  borderColor = "border-white",
+  bgTxt = "",
+}) {
   const [figuraSelecionada, setFiguraSelecionada] = useState(null);
   const [texto, setTexto] = useState("");
   const textareaRef = useRef(null);
@@ -36,8 +42,10 @@ function ModFiguraTextoEsq({ id, onChange }) {
       </div>
 
       {/* Coluna da figura */}
-      <div className="w-1/3 flex flex-col gap-2 bg-pink-400 rounded-2xl p-1">
-        <div className="border w-full flex justify-center rounded-2xl border-dashed border-white flex-col">
+      <div className={`w-1/3 flex flex-col gap-2 ${bgColor} rounded-2xl p-1`}>
+        <div
+          className={`border w-full flex justify-center rounded-2xl border-dashed ${borderColor} flex-col`}
+        >
           {!figuraSelecionada ? (
             <div className="grid grid-cols-3 gap-2">
               {figuras.map((fig, index) => (
