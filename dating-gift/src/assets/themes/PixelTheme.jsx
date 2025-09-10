@@ -81,18 +81,16 @@ function PixelTheme() {
                   onChange={(e) => setTipoSelecionado(e.target.value)}
                   className="flex-1 p-3 border border-amber-400 rounded-lg outline-none text-base h-12 SFMed"
                 >
-                  <div className="lg:text-black">
-                    <option value="texto">Texto</option>
-                    <option value="titulo">Título</option>
-                    <option value="imagem">Imagem</option>
-                    <option value="figura">Figura</option>
-                    <option value="texto-figura-esq">
-                      Texto com figura à direita
-                    </option>
-                    <option value="texto-figura-dir">
-                      Texto com figura à esquerda
-                    </option>
-                  </div>
+                  <option value="texto">Texto</option>
+                  <option value="titulo">Título</option>
+                  <option value="imagem">Imagem</option>
+                  <option value="figura">Figura</option>
+                  <option value="texto-figura-esq">
+                    Texto com figura à direita
+                  </option>
+                  <option value="texto-figura-dir">
+                    Texto com figura à esquerda
+                  </option>
                 </select>
                 <button
                   onClick={addModulo}
