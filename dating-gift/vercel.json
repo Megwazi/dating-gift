@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/" },
+    { "source": "/temas", "destination": "/" }
+  ],
+  "redirects": [{ "source": "/(.*)", "destination": "/404", "statusCode": 404 }]
+}
