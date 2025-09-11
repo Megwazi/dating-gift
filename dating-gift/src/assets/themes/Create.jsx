@@ -1,12 +1,11 @@
 import { useState, useEffect } from "react";
-import Intro from "./Intro";
-import ModTexto from "./assets/components/ModTexto";
-import ModTitulo from "./assets/components/ModTitulo";
-import ModImagem from "./assets/components/ModImagem";
-import ModFigura from "./assets/components/ModFigura";
-import ModFiguraTextoDir from "./assets/components/ModFiguraTextoDir";
-import ModFiguraTextoEsq from "./assets/components/ModFiguraTextoEsq";
-import bgcute from "./assets/img/bg-cute.png";
+import Intro from "../../Intro";
+import ModTexto from "../components/ModTexto";
+import ModTitulo from "../components/ModTitulo";
+import ModImagem from "../components/ModImagem";
+import ModFigura from "../components/ModFigura";
+import ModFiguraTextoDir from "../components/ModFiguraTextoDir";
+import ModFiguraTextoEsq from "../components/ModFiguraTextoEsq";
 import { Link } from "react-router-dom";
 
 function Create() {
@@ -72,6 +71,12 @@ function Create() {
                   {mod.tipo === "texto-figura-esq" && (
                     <ModFiguraTextoEsq id={mod.id} />
                   )}
+                  <button
+                    onClick={() => removeModulo(mod.id)}
+                    className="absolute top-2 right-2 text-pink-600 hover:text-red-600"
+                  >
+                    <i className="bi bi-x-circle text-xl"></i>
+                  </button>
                 </div>
               ))}
             </div>
