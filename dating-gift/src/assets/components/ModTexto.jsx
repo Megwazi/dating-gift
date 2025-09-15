@@ -1,23 +1,45 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
+import Quill from "quill";
+import "quill/dist/quill.snow.css";
+
+// habilitar tamanhos de fonte
+const FontSize = Quill.import("attributors/style/size");
+FontSize.whitelist = ["small", "normal", "large", "huge"];
+Quill.register(FontSize, true);
 
 function ModTexto({ id, onChange }) {
-  const textareaRef = useRef(null);
+  const editorRef = useRef(null);
+  const quillRef = useRef(null);
 
-  const handleChange = (e) => {
-    const ta = textareaRef.current;
-    ta.style.height = "auto";
-    ta.style.height = ta.scrollHeight + "px";
+  useEffect(() => {
+    if (editorRef.current && !quillRef.current) {
+      quillRef.current = new Quill(editorRef.current, {
+        theme: "snow",
+        placeholder: "Digite seu texto...",
+        modules: {
+          toolbar: [
+            [{ size: ["small", "normal", "large", "huge"] }], // tamanho da fonte
+            ["bold", "italic", "underline"], // estilos básicos
+            [{ list: "ordered" }, { list: "bullet" }], // listas
+            ["clean"], // limpar formatação
+          ],
+        },
+      });
 
-    if (onChange) onChange(id, e.target.value); // envia pro pai
-  };
+      quillRef.current.on("text-change", () => {
+        if (onChange) {
+          const html = editorRef.current.querySelector(".ql-editor").innerHTML;
+          onChange(id, html);
+        }
+      });
+    }
+  }, [id, onChange]);
 
   return (
     <div className="p-3 rounded-lg text-black flex flex-col gap-2">
-      <textarea
-        ref={textareaRef}
-        onChange={handleChange}
-        placeholder="Digite seu texto..."
-        className="w-full SFReg resize-none overflow-hidden text-center rounded-md outline-none"
+      <div
+        ref={editorRef}
+        className="w-full SFReg text-center rounded-md outline-none"
       />
     </div>
   );

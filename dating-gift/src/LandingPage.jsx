@@ -232,7 +232,7 @@ function LandingPage() {
                 titulo="Plano Econômico"
                 valor="19,90"
                 icone="bi bi-tag-fill"
-                desc1="Acesso por 1 semana"
+                desc1="Acesso por 1 mês"
                 desc2="Opção de editar"
                 desc3="Todos modelos liberados"
                 iconOp1="bi bi-x-circle"

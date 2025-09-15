@@ -1,4 +1,5 @@
 import { Routes, Route } from "react-router-dom";
+import "quill/dist/quill.core.css";
 import LandingPage from "./LandingPage";
 import Temas from "./Temas";
 import Create from "./assets/themes/Create";
