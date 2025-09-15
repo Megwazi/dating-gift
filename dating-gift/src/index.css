@@ -169,9 +169,3 @@ html {
   background-position: top left;
   background-size: auto;
 }
-
-.ql-editor {
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
-}
