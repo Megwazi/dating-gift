@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import Quill from "quill";
-import "quill/dist/quill.snow.css";
 
 // habilitar tamanhos de fonte
 const FontSize = Quill.import("attributors/style/size");
