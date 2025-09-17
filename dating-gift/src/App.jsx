@@ -12,7 +12,7 @@ function App() {
       <Route path="/temas" element={<Temas />} />
       <Route path="/create" element={<Create />} />
       <Route path="/pixel" element={<PixelTheme />} />
-      <Route path="*" element={<NotFound />} />
+      {/* <Route path="*" element={<NotFound />} /> */}
     </Routes>
   );
 }
